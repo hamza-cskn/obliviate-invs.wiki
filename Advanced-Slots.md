@@ -10,5 +10,9 @@ I called these slots 'Advanced Slots'. ObliviateInvs introduces this feature on 
 - Imitates all click types
 - Calls onPut() and onPickup() events.
 
+You can make Hypixel Skyblock's gui system.
+
+![advslots](https://user-images.githubusercontent.com/36128276/162962990-fd926a92-b410-4986-a8b4-76f300ed47b6.gif)
+
 
 ![advslots](https://user-images.githubusercontent.com/36128276/151204354-dc9f279a-dc6c-48bb-b41d-5dac4479afdd.gif)
