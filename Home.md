@@ -1,1 +1,40 @@
 Welcome to the ObliviateInvs wiki!
+
+# Superficial Usage
+
+### Step 1
+Define and initalize inventory API.
+
+```java
+public class Test extends JavaPlugin {
+
+	public final InventoryAPI inventoryAPI = new InventoryAPI(this);
+
+	@Override
+	public void onEnable() {
+		inventoryAPI.init();
+	}
+
+}
+```
+
+### Step 2
+Create your GUI class
+
+```java
+public class TestGUI extends GUI {
+	
+	public TestGUI(Player player) {
+		               //id      //title     //row
+		super(player, "test-gui", "Test Title", 3);
+	}
+	
+}
+```
+
+### Step 3
+Open your GUI to player
+
+```java
+new TestGUI(player).open();
+```
