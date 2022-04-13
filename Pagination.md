@@ -24,17 +24,16 @@ for (Material material : Material.values()) {
 
 ### Show
 ```java
-		getPagination().update(); // puts page icons
+getPagination().update(); // puts page icons
 		
-		getPagination().firstPage(); // sets page to 0
-		getPagination().lastPage(); // sets page to last page
-		getPagination().isFirstPage();
-		getPagination().isLastPage();
-		getPagination().setPage(3); // sets page to 3
-		getPagination().getPage();
-		getPagination().getLastPage();
-		getPagination().getItems();
-
+getPagination().firstPage(); // sets page to 0
+getPagination().lastPage(); // sets page to last page
+getPagination().isFirstPage();
+getPagination().isLastPage();
+getPagination().setPage(3); // sets page to 3
+getPagination().getPage();
+getPagination().getLastPage();
+getPagination().getItems();
 ```
 
 
