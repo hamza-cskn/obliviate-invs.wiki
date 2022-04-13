@@ -1,6 +1,6 @@
 Welcome to the ObliviateInvs wiki!
 
-# Superficial Usage
+# Beggining to using ObliviateInvs
 
 ### Step 1
 Define and initalize inventory API.
@@ -38,3 +38,8 @@ Open your GUI to player
 ```java
 new TestGUI(player).open();
 ```
+
+You've completed basic pieces!
+
+## Icon Usage
+ 
