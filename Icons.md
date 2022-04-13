@@ -1,6 +1,6 @@
 Icons are all itemstacks shown on GUI.
 
-### Creating icon
+### Creating Icon
 
 ```java
 Icon icon = new Icon(new ItemStack(Material.STONE));
