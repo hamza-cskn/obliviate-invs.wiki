@@ -54,7 +54,7 @@ addItem(0, new Icon(new ItemStack(Material.STONE)));
 addItem(0, new Icon(Material.STONE));
 ```
 
-Fill methods.
+**Fill Methods**
 ```java
 fillGui(new ItemStack(Material.BLACK_STAINED_GLASS_PANE));
 fillGui(new Icon(Material.BLACK_STAINED_GLASS_PANE), 10,11,12); // fills all GUI except 10., 11. and 12. slots.
