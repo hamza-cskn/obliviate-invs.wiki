@@ -1,2 +1,41 @@
-### Pagination
+# Pagination
+
+All GUI object has a special pagination manager. You can access it with `getPagination()` method.
+
+## How to use
+
+### Registering Page Slots
+```java
+getPagination().registerItemSlots(10, 11, 12, 13, 14, 15);
+//or
+getPagination().registerSlotsBetween(10, 15);
+
+getPagination().getSlots();
+```
+
+### Registering Icons
+You must add all icons for all pages.
+
+```java
+for (Material material : Material.values()) {
+	getPagination().addIcon(new Icon(material));
+}
+```
+
+### Show
+```java
+		getPagination().update(); // puts page icons
+		
+		getPagination().firstPage(); // sets page to 0
+		getPagination().lastPage(); // sets page to last page
+		getPagination().isFirstPage();
+		getPagination().isLastPage();
+		getPagination().setPage(3); // sets page to 3
+		getPagination().getPage();
+		getPagination().getLastPage();
+		getPagination().getItems();
+
+```
+
+
 ![sa](https://user-images.githubusercontent.com/36128276/151204704-cd2ba642-e3d1-4810-bece-38a40dc26ee1.gif)
