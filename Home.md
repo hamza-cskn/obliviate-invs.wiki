@@ -48,4 +48,4 @@ https://github.com/Obliviated/ObliviateInvs/wiki/Icons
 https://github.com/Obliviated/ObliviateInvs/wiki/Advanced-Slots
 
 ## Pagination
-https://github.com/Obliviated/ObliviateInvs/wiki/Icons
+https://github.com/Obliviated/ObliviateInvs/wiki/Pagination
