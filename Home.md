@@ -39,7 +39,13 @@ Open your GUI to player
 new TestGUI(player).open();
 ```
 
-You've completed basic pieces!
+You've completed basic pieces! Visit other wiki pages.
 
 ## Icon Usage
- 
+https://github.com/Obliviated/ObliviateInvs/wiki/Icons
+
+## Advanced Slots
+https://github.com/Obliviated/ObliviateInvs/wiki/Advanced-Slots
+
+## Pagination
+https://github.com/Obliviated/ObliviateInvs/wiki/Icons
