@@ -12,15 +12,55 @@ I called these slots 'Advanced Slots'. ObliviateInvs introduces this feature on 
 
 You can make Hypixel Skyblock's gui system.
 
-![advslots](https://user-images.githubusercontent.com/36128276/162962990-fd926a92-b410-4986-a8b4-76f300ed47b6.gif)
-
-
-![advslots](https://user-images.githubusercontent.com/36128276/151204354-dc9f279a-dc6c-48bb-b41d-5dac4479afdd.gif)
-
-
+# Gifs
+![advslots1](https://user-images.githubusercontent.com/36128276/162962990-fd926a92-b410-4986-a8b4-76f300ed47b6.gif)
+![advslots2](https://user-images.githubusercontent.com/36128276/151204354-dc9f279a-dc6c-48bb-b41d-5dac4479afdd.gif)
 
 
 ## How to use
+
+### Registering
+
+```java
+	@Override
+	public void onOpen(InventoryOpenEvent event) {
+		AdvancedSlot advancedSlot1 = addAdvancedIcon(14, new Icon(Material.BARRIER));
+        }
+```
+`Material.BARRIER` is empty slot icon. Also you can make it `Material.AIR`.
+
+### Action Listening
+```java
+                advancedSlot1.onPreClick((event, item) -> {
+			return false; // should event cancelled?
+		});
+
+                advancedSlot1.onPut(event -> {
+                        player.sendMessage("You putted an itemstack to the slot.")
+		});
+
+                advancedSlot1.onPickup(event -> {
+                        player.sendMessage("You took back your item.")
+		});
+
+```
+
+### Custom Advanced Slot handling
+If you're interesting for going to deep. Know these methods.
+
+```java
+advancedSlot1.resetSlot();
+```
+Reputs slot icon.
+
+```java
+		AdvancedSlotManager asm = getAdvancedSlotManager();
+		AdvancedSlot advancedSlot1 = addAdvancedIcon(14, new Icon(Material.BARRIER));
+		asm.putIcon(advancedSlot1, new ItemStack(Material.DIAMOND), null);
+```
+Custom item putting to advanced slot.
+
+
 
 ## Example Code
 
@@ -38,6 +78,14 @@ public class TestGUI extends GUI {
 
 		// FIRST ADVANCED SLOT
 
+		AdvancedSlot advancedSlot2 = addAdvancedIcon(12, new Icon(Material.BARRIER));
+
+		advancedSlot2.onPut(e -> {
+			enchantItem();
+		});
+
+		// SECOND ADVANCED SLOT
+
 		AdvancedSlot advancedSlot1 = addAdvancedIcon(14, new Icon(Material.BARRIER));
 
 		advancedSlot1.onPreClick((e, item) -> {
@@ -47,14 +95,6 @@ public class TestGUI extends GUI {
 			}
 			return false;
 		}).onPut(e -> {
-			enchantItem();
-		});
-
-		// SECOND ADVANCED SLOT
-
-		AdvancedSlot advancedSlot2 = addAdvancedIcon(12, new Icon(Material.BARRIER));
-
-		advancedSlot2.onPut(e -> {
 			enchantItem();
 		});
 
@@ -88,7 +128,7 @@ public class TestGUI extends GUI {
 ```
 
 ### Code Testing
-![advslots2](https://user-images.githubusercontent.com/36128276/163208718-fdfb7426-3409-4fa5-8620-911cbcd1f3ad.gif)
+![advslots3](https://user-images.githubusercontent.com/36128276/163208718-fdfb7426-3409-4fa5-8620-911cbcd1f3ad.gif)
 
 
 
