@@ -17,6 +17,9 @@ icon.setLore(stringArrayList);
 //or
 icon.setLore("1st line", "2nd line");
 
+icon.appendLore("3th line");
+icon.insertLore(0, "0th line");
+
 icon.setAmount(64);
 
 icon.hideFlags(ItemFlag.HIDE_ENCHANTS);
