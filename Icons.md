@@ -42,5 +42,22 @@ icon.setDamage(10);
 icon.onClick(event -> {})
 
 icon.onDrag(event ->{})
+```
 
+### Registering Icons
+Each line has same function. Puts a dysfunctional stone icon to 0. slot of GUI.
+
+```java
+addItem(0, Material.STONE);
+addItem(0, new ItemStack(Material.STONE));
+addItem(0, new Icon(new ItemStack(Material.STONE)));
+addItem(0, new Icon(Material.STONE));
+```
+
+Fill methods.
+```java
+fillGui(new ItemStack(Material.BLACK_STAINED_GLASS_PANE));
+fillGui(new Icon(Material.BLACK_STAINED_GLASS_PANE), 10,11,12); // fills all GUI except 10., 11. and 12. slots.
+fillColumn(new Icon(Material.BLACK_STAINED_GLASS_PANE), 0); // column numbers are starting from 0.
+fillRow(new Icon(Material.BLACK_STAINED_GLASS_PANE), 0); // row numbers are starting from 0.
 ```
