@@ -47,8 +47,6 @@ public class TestGUI extends GUI {
 			}
 			return false;
 		}).onPut(e -> {
-			assert e != null; // Naturally e is NotNull. But we triggered here from line 49.
-			assert e.getCurrentItem() != null;
 			enchantItem();
 		});
 
