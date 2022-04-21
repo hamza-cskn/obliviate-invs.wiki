@@ -63,4 +63,7 @@ fillRow(new Icon(Material.BLACK_STAINED_GLASS_PANE), 0); // row numbers are star
 ```
 
 ### Note
-Icon methods returns the object again.
+Icon methods returns the object again. This is means you can make that:
+```java
+new Icon(Material.STONE).setName("Stone").setLore("it is a special stone").setAmount(10);
+```
