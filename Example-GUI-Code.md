@@ -69,7 +69,7 @@ public class SelectServerGUI extends GUI {
 		getItems(); item map of gui
 		getPagination(); pagination manager of gui
 		getPlugin(); your plugin's instance
-		getSize(); row amount of the gui
+		getSize(); 9 * row amount of the gui
 		getTitle(); title text of the gui
 		 */
 	}
