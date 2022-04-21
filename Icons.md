@@ -61,3 +61,6 @@ fillGui(new Icon(Material.BLACK_STAINED_GLASS_PANE), 10,11,12); // fills all GUI
 fillColumn(new Icon(Material.BLACK_STAINED_GLASS_PANE), 0); // column numbers are starting from 0.
 fillRow(new Icon(Material.BLACK_STAINED_GLASS_PANE), 0); // row numbers are starting from 0.
 ```
+
+### Note
+Icon methods returns object again.
