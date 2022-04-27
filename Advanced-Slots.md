@@ -32,7 +32,7 @@ You can make Hypixel Skyblock's gui system.
 ### Action Listening
 ```java
                 advancedSlot1.onPreClick((event, item) -> {
-			return false; // should event cancelled?
+			return false; // should event be cancelled?
 		});
 
                 advancedSlot1.onPut(event -> {
