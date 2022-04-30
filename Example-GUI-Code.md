@@ -60,9 +60,9 @@ public class SelectServerGUI extends GUI {
 		});
 
 
-		sendTitleUpdate("Test2"); // sets title of gui
+		sendTitleUpdate("New Title"); // sets title of gui
 
-		sendSizeUpdate("Test2"); //sets size of gui
+		sendSizeUpdate(54); //sets size(not row) of gui
 
 		/*
 		Other GUI class methods
