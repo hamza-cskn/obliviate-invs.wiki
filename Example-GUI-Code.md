@@ -60,6 +60,10 @@ public class SelectServerGUI extends GUI {
 		});
 
 
+		sendTitleUpdate("Test2"); // sets title of gui
+
+		sendSizeUpdate("Test2"); //sets size of gui
+
 		/*
 		Other GUI class methods
 
@@ -71,6 +75,7 @@ public class SelectServerGUI extends GUI {
 		getPlugin(); your plugin's instance
 		getSize(); 9 * row amount of the gui
 		getTitle(); title text of the gui
+
 		 */
 	}
 
