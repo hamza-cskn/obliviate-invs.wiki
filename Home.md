@@ -8,7 +8,7 @@ Define and initalize inventory API.
 ```java
 public class Test extends JavaPlugin {
 
-	private final InventoryAPI<Test> inventoryAPI = new InventoryAPI<>(this);
+	private final InventoryAPI inventoryAPI = new InventoryAPI();
 
 	@Override
 	public void onEnable() {
