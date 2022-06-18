@@ -5,7 +5,7 @@
 public class SelectServerGUI extends GUI {
 
 	public SelectServerGUI(Player player) {
-		super(player, "selcet-server-gui", "Select Server to Connect", 6);
+		super(player, "select-server-gui", "Select Server to Connect", 6);
 	}
 
 	@Override
