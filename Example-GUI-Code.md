@@ -23,7 +23,7 @@ public class SelectServerGUI extends GUI {
 		//add emerald to 14. slot of gui
 		addItem(14, new Icon(Material.EMERALD));
 
-		//add emerald named 'GREEN DIAMOND' to 15. slot of gui
+		//add emerald named 'Green Diamond' to 15. slot of gui
 		addItem(15, new Icon(Material.EMERALD).setName("Green Diamond"));
 
 		//create custom icon. set their name and lore.
@@ -41,9 +41,9 @@ public class SelectServerGUI extends GUI {
 
 		anIcon.hideFlags(); // hide flags of icon (ex: damage of sword)
 
-		anIcon.enchant(Enchantment.ARROW_DAMAGE, 100); //enchant the icon
+		anIcon.enchant(Enchantment.ARROW_DAMAGE, 100); //enchant the icon (supports enchanted book enchantments)
 
-		anIcon.setDamage(10); // set damage of icon
+		anIcon.setDurability(10); // set durability(damage) of icon
 
 		anIcon.onClick(e -> { //define click event as variable named 'e'
 			player.sendMessage("You clicked the icon!"); //send message when player clicked
@@ -80,8 +80,9 @@ public class SelectServerGUI extends GUI {
 	}
 
 	@Override
-	public void onClick(InventoryClickEvent e) {
+	public boolean onClick(InventoryClickEvent e) {
 		player.sendMessage("You clicked on this gui!");
+		return true; //returns should event be cancelled
 	}
 
 	@Override
