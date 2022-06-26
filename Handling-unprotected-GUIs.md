@@ -14,7 +14,7 @@ new Icon().onClick(e -> {
 ```
 
 ## Disabling protections of all slots
-The onClick() event returns 'should slot be protected'. If it returns false, ObliviateInvs does not cancel click event. Also Icon click event triggering after this check. So you can override from icon click event.
+If onClick() returns true, ObliviateInvs does not cancel click event. Also Icon click event triggering after this check. So you can override from icon click event.
 ```java
         @Override
 	public boolean onClick(InventoryClickEvent e) {
