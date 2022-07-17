@@ -68,7 +68,7 @@ example-configurable-gui:
         - '*'
 ```
 ### MINIMAL CONFIGURATION
-You _**must **_specify sections below to your config file.
+You _**must**_ specify sections below to your config file.
 ```YAML
 example-configurable-gui:
   title: 'Custom Title'
