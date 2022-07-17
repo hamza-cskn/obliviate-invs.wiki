@@ -67,5 +67,17 @@ example-configurable-gui:
         #- 'HIDE_ENCHANTS'
         - '*'
 ```
+### Minimal Configuration
+```YAML
+example-configurable-gui:
+  title: 'Custom Title'
+  row: 5
+  icons:
+    functional-test-icon:
+      material: DIAMOND_BOOTS
+      slot: 4
+```
+
+
 ### RESULT
 ![image](https://user-images.githubusercontent.com/36128276/179426446-958655aa-264f-4198-a6da-484d83522b72.png)
