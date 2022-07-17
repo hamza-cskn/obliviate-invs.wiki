@@ -2,7 +2,7 @@
 
 
 ```java
-public class SelectServerGUI extends GUI {
+public class SelectServerGUI extends Gui {
 
 	public SelectServerGUI(Player player) {
 		super(player, "select-server-gui", "Select Server to Connect", 6);
