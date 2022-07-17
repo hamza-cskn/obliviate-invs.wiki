@@ -67,7 +67,8 @@ example-configurable-gui:
         #- 'HIDE_ENCHANTS'
         - '*'
 ```
-### Minimal Configuration
+### MINIMAL CONFIGURATION
+You _**must **_specify sections below to your config file.
 ```YAML
 example-configurable-gui:
   title: 'Custom Title'
