@@ -1,0 +1,70 @@
+## Step 1
+Specify your menu configuration section to the API.
+
+Its called with 'default table' because you can specify different configuration files for each gui.
+
+```java
+public class Test extends JavaPlugin {
+
+	@Override
+	public void onEnable() {
+		new InventoryAPI(this).init();
+		GuiConfigurationTable.setDefaultConfigurationTable(new GuiConfigurationTable(getConfig()));
+	}
+}
+```
+
+## Step 2
+Extends ConfigurableGui class. This class extends the Gui class. You cannot set title and size of configurable guis in constructor. These attributes automatically sets on init. If you want override them, you can use setTitle, setSize methods after super() call.
+
+Second parameter is id of the GUI. This id will be used on configuration sections. If you want to change section name but you don't want to change id of GUI, then override getSectionPath() method.
+```java
+public class ConfigurableTestGUI extends ConfigurableGui {
+
+	public ConfigurableTestGUI(Player player) {
+		super(player, "example-configurable-gui");
+	}
+}
+```
+
+## Step 3
+Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
+
+**Dysfunctional icons** are completely configuration file based and independent any extra in-build code. You can add custom dysfunctional icons only using the config. For example, filler items.
+
+**Functional icons** are executable icons. You must program these icons in-build.
+
+### CODE
+```java
+        @Override
+	public void onOpen(InventoryOpenEvent event) {
+                # puts all dysfunctional icons
+		putDysfunctionalIcons(); 
+
+                # puts a functional icon which is named "functional-test-icon"
+		putIcon("functional-test-icon", e -> {
+			player.sendMessage("You clicked");
+		});
+	}
+```
+### CONFIG
+```YAML
+example-configurable-gui:
+  title: 'Custom Title'
+  row: 5
+  icons:
+    filler-item:
+      material: BLACK_STAINED_GLASS_PANE
+      display-name: '&a'
+      slot: 0-8
+    functional-test-icon:
+      material: DIAMOND_BOOTS
+      display-name: '&aGem'
+      slot: 4
+      enchantments:
+        - 'DEPTH_STRIDER:1'
+      item-flags:
+        #- 'HIDE_ENCHANTS'
+        - '*'```
+### RESULT
+![image](https://user-images.githubusercontent.com/36128276/179426405-bc8ab66d-c366-4383-80c8-71865a93de28.png)
