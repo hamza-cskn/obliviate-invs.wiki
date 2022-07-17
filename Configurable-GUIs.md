@@ -1,5 +1,5 @@
 ## Step 1
-Specify your menu configuration section to the API.
+Specify your menu configuration section/file to the API.
 
 Its called with 'default table' because you can specify different configuration files for each gui.
 
