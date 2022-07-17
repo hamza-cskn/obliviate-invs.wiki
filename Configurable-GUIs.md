@@ -65,6 +65,7 @@ example-configurable-gui:
         - 'DEPTH_STRIDER:1'
       item-flags:
         #- 'HIDE_ENCHANTS'
-        - '*'```
+        - '*'
+```
 ### RESULT
-![image](https://user-images.githubusercontent.com/36128276/179426405-bc8ab66d-c366-4383-80c8-71865a93de28.png)
+![image](https://user-images.githubusercontent.com/36128276/179426446-958655aa-264f-4198-a6da-484d83522b72.png)
