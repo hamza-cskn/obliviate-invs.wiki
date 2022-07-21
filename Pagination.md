@@ -1,6 +1,6 @@
 # Pagination
 
-All GUI object has a special pagination manager. You can access it with `getPagination()` method.
+All GUI object has a special pagination manager.
 
 ## How to use
 
