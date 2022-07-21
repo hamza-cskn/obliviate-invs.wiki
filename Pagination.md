@@ -18,7 +18,7 @@ You must add all icons for all pages.
 
 ```java
 for (Material material : Material.values()) {
-	getPagination().addIcon(new Icon(material));
+	getPagination().addItem(new Icon(material));
 }
 ```
 
@@ -26,12 +26,12 @@ for (Material material : Material.values()) {
 ```java
 getPagination().update(); // puts page icons
 		
-getPagination().firstPage(); // sets page to 0
-getPagination().lastPage(); // sets page to last page
+getPagination().goFirstPage(); // sets page to 0
+getPagination().goLastPage(); // sets page to last page
 getPagination().isFirstPage();
 getPagination().isLastPage();
-getPagination().nextPage(); // sets page to page+1 
-getPagination().previousPage(); // sets page to page-1
+getPagination().goNextPage(); // sets page to page+1 
+getPagination().goPreviousPage(); // sets page to page-1
 getPagination().setPage(3); // sets page to 3
 getPagination().getPage();
 getPagination().getLastPage();
