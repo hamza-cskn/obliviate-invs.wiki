@@ -95,7 +95,7 @@ Sometimes you may need deserialize itemstacks manually. obliviate-invs uses `mc.
 ```java
 ItemStack item = ItemStackSerializer.deserializeItemStack(section, guiConfigurationTable);
 ```
-This method deserialize a configuration as a itemstack. This method parses item type, name, lore, amount, durability, enchantment, item flags, custom model data and unbreakability. However, this method does not parse placeholders because this type of itemstack must be raw to caching itemstacks and applying placeholders at runtime.
+This method deserialize a configuration as an itemstack. This method parses item type, name, lore, amount, durability, enchantment, item flags, custom model data and unbreakability. However, this method does not parse placeholders because this type of itemstack must be raw to caching itemstacks and applying placeholders at runtime.
 
 ## Placeholder Appling
 ```java
