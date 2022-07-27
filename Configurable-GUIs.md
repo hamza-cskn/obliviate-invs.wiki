@@ -87,6 +87,7 @@ example-configurable-gui:
 
 ***
 
+# Manual Deserializing ItemStacks
 
 Sometimes you may need deserialize itemstacks manually. obliviate-invs uses `mc.obliviate.inventory.configurable.util.ItemStackSerializer.class` to deserializing. 
 
