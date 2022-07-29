@@ -15,7 +15,7 @@ public class Test extends JavaPlugin {
 ```
 
 ## Step 2
-Extends ConfigurableGui class. This class extends the Gui class. You cannot set title and size of configurable guis in constructor. These attributes automatically sets on init. If you want override them, you can use setTitle, setSize methods after super() call.
+Extend ConfigurableGui class. This class extends the Gui class. You cannot set title and size of configurable guis in constructor. These attributes automatically sets on init. If you want override them, you can use setTitle, setSize methods after super() call.
 
 Second parameter is id of the GUI. This id will be used on configuration sections. If you want to change section name but you don't want to change id of GUI, then override getSectionPath() method.
 ```java
@@ -33,6 +33,8 @@ Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
 **Dysfunctional icons** are completely configuration file based and independent any extra in-build code. You can add custom dysfunctional icons only using the config. For example, filler items.
 
 **Functional icons** are executable icons. You must program these icons in-build.
+
+**Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relax about using `getIcon()` or `putIcon()` methods very stylish.
 
 ### CODE
 ```java
