@@ -1,3 +1,11 @@
+## What Are GUI Configuration Tables
+GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names.
+
+```java
+new GuiConfigurationTable(myMenuConfig).setMaterialSectionName("type");
+```
+Changes the 'material' section name to 'type' for GUIs in myMenuConfig.
+
 ## Step 1
 Specify your menu configuration section/file to the API.
 
