@@ -80,13 +80,15 @@ public class SelectServerGUI extends Gui {
 	}
 
 	@Override
-	public boolean onClick(InventoryClickEvent e) {
+	public boolean onClick(InventoryClickEvent event) {
+                super.onClick(event);
 		player.sendMessage("You clicked on this gui!");
 		return true; //returns should event be cancelled
 	}
 
 	@Override
 	public void onClose(InventoryCloseEvent event) {
+                super.onClose(event);
 		open(); //update menu
 		player.sendMessage("You can not close this menu!");
 	}
