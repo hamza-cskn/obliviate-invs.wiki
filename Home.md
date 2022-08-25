@@ -8,7 +8,7 @@ Define and initalize inventory API.
 ```java
 public class Test extends JavaPlugin {
 
-	private final InventoryAPI inventoryAPI = new InventoryAPI();
+	private final InventoryAPI inventoryAPI = new InventoryAPI(this);
 
 	@Override
 	public void onEnable() {
@@ -28,7 +28,12 @@ public class TestGUI extends GUI {
 		               //id      //title     //row
 		super(player, "test-gui", "Test Title", 3);
 	}
-	
+
+        @Override
+	public void onOpen(InventoryOpenEvent event) {
+                       //slot
+		addItem(0, new Icon(Material.STONE)));
+	}
 }
 ```
 
