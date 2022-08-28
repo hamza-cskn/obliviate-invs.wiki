@@ -1,7 +1,7 @@
 ## What Are GUI Configuration Tables
 GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
 
-## Complex ItemMetas
+## Complex Item Datas
 Some item stacks has complex metadatas. For example; potions, banners, fireworks, books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
 
 ```yaml
@@ -18,8 +18,8 @@ item2:
       stored-enchants:
         PROTECTION_PROJECTILE: 4
 ```
-**item1 **is a simple diamond chestplate. It doesn't have any metadata.
-**item2 **is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
+**item1** is a simple diamond chestplate. It doesn't have any metadata.
+**item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
 
 
 
