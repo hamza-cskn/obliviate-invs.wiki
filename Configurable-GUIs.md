@@ -1,6 +1,12 @@
 ## What Are GUI Configuration Tables
 GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
 
+
+```java
+new GuiConfigurationTable(myMenuConfig).setMaterialSectionName("type");
+```
+Changes the 'material' section name to 'type' for GUIs in myMenuConfig.
+
 ## Complex Item Datas
 Some item stacks has complex metadatas. For example; potions, banners, fireworks, books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
 
@@ -21,12 +27,7 @@ item2:
 - **item1** is a simple diamond chestplate. It doesn't have any metadata.
 - **item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
 
-
-
-```java
-new GuiConfigurationTable(myMenuConfig).setMaterialSectionName("type");
-```
-Changes the 'material' section name to 'type' for GUIs in myMenuConfig.
+# Beggining to use configurable GUIs
 
 ## Step 1
 Specify your menu configuration section/file to the API.
