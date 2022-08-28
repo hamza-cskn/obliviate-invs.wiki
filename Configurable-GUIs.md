@@ -18,8 +18,8 @@ item2:
       stored-enchants:
         PROTECTION_PROJECTILE: 4
 ```
-**item1** is a simple diamond chestplate. It doesn't have any metadata.
-**item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
+- **item1** is a simple diamond chestplate. It doesn't have any metadata.
+- **item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
 
 
 
