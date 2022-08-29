@@ -21,6 +21,7 @@ If onClick() returns true, ObliviateInvs does not cancel click event. Also Icon 
 		return false;
 	}
         public void anyMethod() {
-             new Icon(Material.STONE).onClick(e -> setCancelled(true)) //always icon click event triggers finally. so you cannot pickup this stone.
-}
+             new Icon(Material.STONE).onClick(e -> e.setCancelled(true)) 
+            //always icon click event triggers finally. so you cannot pickup this stone.
+         }
 ```
