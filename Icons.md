@@ -39,9 +39,13 @@ icon.setDamage(10);
 
 ```java
 
-icon.onClick(event -> {})
+icon.onClick(event -> {
+    player.sendMessage("you clicked to an icon.");
+});
 
-icon.onDrag(event ->{})
+icon.onDrag(event -> {
+    player.sendMessage("you dragged an icon.");
+});
 ```
 
 ### Registering Icons
