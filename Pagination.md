@@ -9,11 +9,11 @@ All GUI object has a special pagination manager.
 
 PaginationManager pagination = new PaginationManager(this);
 
-getPagination().registerItemSlots(10, 11, 12, 13, 14, 15);
+pagination.registerItemSlots(10, 11, 12, 13, 14, 15);
 //or
-getPagination().registerSlotsBetween(10, 15);
+pagination.registerSlotsBetween(10, 15);
 
-getPagination().getSlots();
+pagination.getSlots();
 ```
 
 ### Registering Icons
