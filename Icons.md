@@ -32,7 +32,7 @@ icon.enchant(Enchantment.ARROW_DAMAGE, 2);
 //or
 icon.enchant(enchantmentsMap);
 		
-icon.setDamage(10);
+icon.setDurability(10);
 ```
 
 ### Listening Icon Actions
