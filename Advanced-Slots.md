@@ -22,9 +22,11 @@ You can make Hypixel Skyblock's gui system.
 ### Registering
 
 ```java
+	AdvancedSlotManager advancedSlotManager = new AdvancedSlotManager(this);
+		
 	@Override
 	public void onOpen(InventoryOpenEvent event) {
-		AdvancedSlot advancedSlot1 = addAdvancedIcon(14, new Icon(Material.BARRIER));
+		AdvancedSlot advancedSlot1 = advancedSlotManager.addAdvancedIcon(29, new Icon(Material.AIR));
         }
 ```
 `Material.BARRIER` is empty slot icon. Also you can make it `Material.AIR`.
