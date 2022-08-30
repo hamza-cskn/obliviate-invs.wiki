@@ -6,6 +6,9 @@ All GUI object has a special pagination manager.
 
 ### Registering Page Slots
 ```java
+
+PaginationManager pagination = new PaginationManager(this);
+
 getPagination().registerItemSlots(10, 11, 12, 13, 14, 15);
 //or
 getPagination().registerSlotsBetween(10, 15);
