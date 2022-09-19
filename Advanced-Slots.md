@@ -56,8 +56,9 @@ advancedSlot1.resetSlot();
 Reputs slot icon.
 
 ```java
-		AdvancedSlotManager asm = getAdvancedSlotManager();
-		AdvancedSlot advancedSlot1 = asm.putIconToAdvancedSlot(14, new Icon(Material.DIAMOND));
+	AdvancedSlotManager asm = getAdvancedSlotManager();
+	AdvancedSlot advancedSlot1;
+	asm.putIconToAdvancedSlot(advancedSlot1, new Icon(Material.DIAMOND));
 ```
 Custom item putting to advanced slot.
 
