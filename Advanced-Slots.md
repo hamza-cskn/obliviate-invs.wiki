@@ -70,9 +70,7 @@ advancedSlot1.resetSlot();
 Reputs empty slot icon. For example, barrier.
 
 ```java
-	AdvancedSlotManager asm = getAdvancedSlotManager();
-	AdvancedSlot advancedSlot;
-	asm.putIconToAdvancedSlot(advancedSlot1, new Icon(Material.DIAMOND));
+	advancedSlotManager.putIconToAdvancedSlot(advancedSlot, new Icon(Material.DIAMOND));
 ```
 Puts an item stack to advanced slot without player.
 
