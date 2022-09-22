@@ -1,11 +1,32 @@
 ## What Are GUI Configuration Tables
 GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
 
+#### DEFAULT
+```yaml
+example-configurable-gui:
+  title: 'Custom Title'
+  row: 5
+  icons:
+    functional-test-icon:
+      material: DIAMOND_BOOTS
+      slot: 4
+```
 
 ```java
 new GuiConfigurationTable(myMenuConfig).setMaterialSectionName("type");
 ```
 Changes the 'material' section name to 'type' for GUIs in myMenuConfig.
+
+#### AFTER CODE ABOVE
+```yaml
+example-configurable-gui:
+  title: 'Custom Title'
+  row: 5
+  icons:
+    functional-test-icon:
+      type: DIAMOND_BOOTS #<----
+      slot: 4
+```
 
 ## Complex Item Datas
 Some item stacks has complex metadatas. For example; potions, banners, fireworks, books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
