@@ -1,53 +1,3 @@
-## What Are GUI Configuration Tables
-GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
-
-#### DEFAULT
-```yaml
-example-configurable-gui:
-  title: 'Custom Title'
-  row: 5
-  icons:
-    functional-test-icon:
-      material: DIAMOND_BOOTS
-      slot: 4
-```
-
-```java
-new GuiConfigurationTable(myMenuConfig).setMaterialSectionName("type");
-```
-Changes the 'material' section name to 'type' for GUIs in myMenuConfig.
-
-#### AFTER CODE ABOVE
-```yaml
-example-configurable-gui:
-  title: 'Custom Title'
-  row: 5
-  icons:
-    functional-test-icon:
-      type: DIAMOND_BOOTS #<----
-      slot: 4
-```
-
-## Complex Item Datas
-Some item stacks has complex metadatas. For example; potions, banners, fireworks, books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
-
-```yaml
-item1:
-  material: DIAMOND_CHESTPLATE
-item2:
-  bukkit-serializing: true
-  item:
-    ==: org.bukkit.inventory.ItemStack
-    type: ENCHANTED_BOOK
-    meta:
-      ==: ItemMeta
-      meta-type: ENCHANTED
-      stored-enchants:
-        PROTECTION_PROJECTILE: 4
-```
-- **item1** is a simple diamond chestplate. It doesn't have any metadata.
-- **item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
-
 # Beggining to use configurable GUIs
 
 ## Step 1
@@ -139,13 +89,70 @@ example-configurable-gui:
 
 
 
+
+
+
+***
+
+## What Are GUI Configuration Tables
+GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
+
+#### DEFAULT
+```yaml
+example-configurable-gui:
+  title: 'Custom Title'
+  row: 5
+  icons:
+    functional-test-icon:
+      material: DIAMOND_BOOTS
+      slot: 4
+```
+
+```java
+new GuiConfigurationTable(myMenuConfig).setMaterialSectionName("type");
+```
+Changes the 'material' section name to 'type' for GUIs in myMenuConfig.
+
+#### AFTER THE CODE ABOVE
+```yaml
+example-configurable-gui:
+  title: 'Custom Title'
+  row: 5
+  icons:
+    functional-test-icon:
+      type: DIAMOND_BOOTS #<----
+      slot: 4
+```
+
+***
+
+## Serializing Complex Item Datas
+Some item stacks has complex metadatas. For example; potions, banners, fireworks, enchanted books, written books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
+
+```yaml
+item1:
+  material: DIAMOND_CHESTPLATE
+item2:
+  bukkit-serializing: true
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        PROTECTION_PROJECTILE: 4
+```
+- **item1** is a simple diamond chestplate. It doesn't have any metadata.
+- **item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
+
 ***
 
 # Manual Deserializing ItemStacks
 
 Sometimes you may need deserialize itemstacks manually. obliviate-invs uses `mc.obliviate.inventory.configurable.util.ItemStackSerializer.class` to deserializing. 
 
-## Deserializing
+## Deserializing YAML Configuration To Item
 ```java
 ItemStack item = ItemStackSerializer.deserializeItemStack(section, guiConfigurationTable);
 ```
@@ -157,7 +164,22 @@ PlaceholderUtil placeholderUtil = new PlaceholderUtil().add("{any_placeholder}",
 ItemStackSerializer.applyPlaceholdersToItemStack(item, placeholderUtil);
 ```
 
-## Serializing
+## Serializing An Item To YAML Configuration
+
+```yaml
+example-root-section:
+  item:
+```
+`section` variable defines `example-root-section.item`.
+
+```java
 ItemStackSerializer.serializeItemStack(item, section);
+```
 
-
+#### AFTER THE CODE ABOVE
+```yaml
+example-root-section:
+  item:
+    material: STONE
+    display-name: 'a stone'
+```
