@@ -1,4 +1,4 @@
-Icons are all itemstacks shown on GUI.
+Icons are all item stacks shown on GUI.
 
 ### Creating Icon
 
