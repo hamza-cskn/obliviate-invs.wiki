@@ -1,4 +1,4 @@
-## What is Advanced Slots
+## What are Advanced Slots
 Remember Enchantment Table's gui.
 
 ![image](https://user-images.githubusercontent.com/36128276/162952857-fa8ed5d8-7f32-4b2a-994b-9674acabaf58.png)
@@ -22,30 +22,44 @@ You can make Hypixel Skyblock's gui system.
 ### Registering
 
 ```java
+public class TestGui extends Gui {
+
 	AdvancedSlotManager advancedSlotManager = new AdvancedSlotManager(this);
 		
 	@Override
 	public void onOpen(InventoryOpenEvent event) {
-		AdvancedSlot advancedSlot1 = advancedSlotManager.addAdvancedIcon(29, new Icon(Material.AIR));
+		AdvancedSlot advancedSlot = advancedSlotManager.addAdvancedIcon(29, new Icon(Material.BARRIER));
         }
+}
 ```
 `Material.BARRIER` is empty slot icon. Also you can make it `Material.AIR`.
 
 ### Action Listening
 ```java
-                advancedSlot1.onPreClick((event, item) -> {
+                advancedSlot.onPrePutClick((event, item) -> {
 			return false; // should event be cancelled?
 		});
 
-                advancedSlot1.onPut(event -> {
-                        player.sendMessage("You putted an itemstack to the slot.")
+                advancedSlot.onPrePickupClick((event, item) -> {
+			return false; // should event be cancelled?
 		});
 
-                advancedSlot1.onPickup(event -> {
-                        player.sendMessage("You took back your item.")
+                advancedSlot.onPut((event, item) -> {
+                        player.sendMessage("You putted " item.getAmount() + " of "+ item.getType())
 		});
 
+                advancedSlot.onPickup((event, item) -> {
+                        player.sendMessage("You took " item.getAmount() + " of "+ item.getType())
+		});
 ```
+`event` and `item` parameters are non-null.
+
+When a player clicks to an empty advanced slot with a stone, onPrePut event will be called. If onPrePut returns false, onPut event will be called. Everything is same for pickup events.
+
+### CAUTION
+item paremeter gives you placed/taken item stack. DOES NOT gives new item stack on the advanced slot.
+
+If the player puts 32x cobblestone to an empty advanced slot, item parameter will be 32x of cobblestone. However if the player continues and right clicks on 32x of cobblestone with a stack of cobblestone, this action will add 1 cobblestone to the 32 of cobblestones on the gui. So, `item` parameter will be 1x of cobblestone in that state.
 
 ### Custom Advanced Slot handling
 If you're interesting for going to deep. Know these methods.
@@ -53,16 +67,14 @@ If you're interesting for going to deep. Know these methods.
 ```java
 advancedSlot1.resetSlot();
 ```
-Reputs slot icon.
+Reputs empty slot icon. For example, barrier.
 
 ```java
 	AdvancedSlotManager asm = getAdvancedSlotManager();
-	AdvancedSlot advancedSlot1;
+	AdvancedSlot advancedSlot;
 	asm.putIconToAdvancedSlot(advancedSlot1, new Icon(Material.DIAMOND));
 ```
-Custom item putting to advanced slot.
-
-
+Puts an item stack to advanced slot without player.
 
 ## Example Code
 
