@@ -126,28 +126,6 @@ example-configurable-gui:
 
 ***
 
-## Serializing Complex Item Datas
-Some item stacks has complex metadatas. For example; potions, banners, fireworks, enchanted books, written books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
-
-```yaml
-item1:
-  material: DIAMOND_CHESTPLATE
-item2:
-  bukkit-serializing: true
-  item:
-    ==: org.bukkit.inventory.ItemStack
-    type: ENCHANTED_BOOK
-    meta:
-      ==: ItemMeta
-      meta-type: ENCHANTED
-      stored-enchants:
-        PROTECTION_PROJECTILE: 4
-```
-- **item1** is a simple diamond chestplate. It doesn't have any metadata.
-- **item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
-
-***
-
 # Manual Deserializing ItemStacks
 
 Sometimes you may need deserialize itemstacks manually. obliviate-invs uses `mc.obliviate.inventory.configurable.util.ItemStackSerializer.class` to deserializing. 
@@ -183,3 +161,24 @@ example-root-section:
     material: STONE
     display-name: 'a stone'
 ```
+
+### Serializing Complex Item Datas
+Some item stacks has complex metadatas. For example; potions, banners, fireworks, enchanted books, written books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
+
+```yaml
+item1:
+  material: DIAMOND_CHESTPLATE
+item2:
+  bukkit-serializing: true
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        PROTECTION_PROJECTILE: 4
+```
+- **item1** is a simple diamond chestplate. It doesn't have any metadata.
+- **item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
+
