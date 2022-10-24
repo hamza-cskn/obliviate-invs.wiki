@@ -4,14 +4,14 @@ All GUI objects should have special pagination manager.
 
 ## How to use
 
-### Registering Page Slots
-
+### Define Pagination Manager of the GUI
 ```java
 private final PaginationManager pagination = new PaginationManager(this);
 
 public class TestGUI extends GUI {
 }
 ```
+### Registering Page Slots
 ```java
 this.pagination.registerItemSlots(10, 11, 12, 13, 14, 15);
 //or
