@@ -3,7 +3,7 @@ Welcome to the ObliviateInvs wiki!
 # Beggining to using ObliviateInvs
 
 ### Step 1
-Define and initalize inventory API.
+Define and initalize the inventory API.
 
 ```java
 public class Test extends JavaPlugin {
@@ -19,7 +19,7 @@ public class Test extends JavaPlugin {
 ```
 
 ### Step 2
-Create your GUI class
+Create your GUI class.
 
 ```java
 public class TestGUI extends GUI {
@@ -38,7 +38,7 @@ public class TestGUI extends GUI {
 ```
 
 ### Step 3
-Open your GUI to player
+Open your GUI to player.
 
 ```java
 new TestGUI(player).open();
