@@ -1,6 +1,6 @@
 # Pagination
 
-All GUI object has a special pagination manager.
+All GUI objects should have special pagination manager.
 
 ## How to use
 
