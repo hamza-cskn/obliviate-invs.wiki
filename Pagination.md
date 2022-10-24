@@ -5,15 +5,19 @@ All GUI objects should have special pagination manager.
 ## How to use
 
 ### Registering Page Slots
+
 ```java
+private final PaginationManager pagination = new PaginationManager(this);
 
-PaginationManager pagination = new PaginationManager(this);
-
-pagination.registerItemSlots(10, 11, 12, 13, 14, 15);
+public class TestGUI extends GUI {
+}
+```
+```java
+this.pagination.registerItemSlots(10, 11, 12, 13, 14, 15);
 //or
-pagination.registerSlotsBetween(10, 15);
+this.pagination.registerSlotsBetween(10, 15);
 
-pagination.getSlots();
+this.pagination.getSlots();
 ```
 
 ### Registering Icons
@@ -21,24 +25,24 @@ You must add all icons for all pages.
 
 ```java
 for (Material material : Material.values()) {
-	getPagination().addItem(new Icon(material));
+	this.pagination.addItem(new Icon(material));
 }
 ```
 
 ### Show
 ```java
-getPagination().update(); // puts page icons
+this.pagination.update(); // puts page icons
 		
-getPagination().goFirstPage(); // sets page to 0
-getPagination().goLastPage(); // sets page to last page
-getPagination().isFirstPage();
-getPagination().isLastPage();
-getPagination().goNextPage(); // sets page to page+1 
-getPagination().goPreviousPage(); // sets page to page-1
-getPagination().setPage(3); // sets page to 3
-getPagination().getPage();
-getPagination().getLastPage();
-getPagination().getItems();
+this.pagination.goFirstPage(); // sets page to 0
+this.pagination.goLastPage(); // sets page to last page
+this.pagination.isFirstPage();
+this.pagination.isLastPage();
+this.pagination.goNextPage(); // sets page to page+1 
+this.pagination.goPreviousPage(); // sets page to page-1
+this.pagination.setPage(3); // sets page to 3
+this.pagination.getPage();
+this.pagination.getLastPage();
+this.pagination.getItems();
 ```
 
 
