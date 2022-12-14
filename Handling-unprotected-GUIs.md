@@ -18,7 +18,7 @@ If onClick() returns true, ObliviateInvs does not cancel click event. Also Icon 
 ```java
         @Override
 	public boolean onClick(InventoryClickEvent e) {
-		return false;
+		return true;
 	}
         public void anyMethod() {
              new Icon(Material.STONE).onClick(e -> e.setCancelled(true)) 
