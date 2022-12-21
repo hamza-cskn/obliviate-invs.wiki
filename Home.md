@@ -3,16 +3,14 @@ Welcome to the ObliviateInvs wiki!
 # Beggining to using ObliviateInvs
 
 ### Step 1
-Define and initalize the inventory API.
+Initalize the inventory API.
 
 ```java
 public class Test extends JavaPlugin {
 
-	private final InventoryAPI inventoryAPI = new InventoryAPI(this);
-
 	@Override
 	public void onEnable() {
-		inventoryAPI.init();
+		new InventoryAPI(this).init();
 	}
 
 }
@@ -22,17 +20,17 @@ public class Test extends JavaPlugin {
 Create your GUI class.
 
 ```java
-public class TestGUI extends GUI {
+public class TestGui extends Gui {
 	
-	public TestGUI(Player player) {
-		               //id      //title     //row
+	public TestGui(Player player) {
 		super(player, "test-gui", "Test Title", 3);
+		     //player, id, title, row
 	}
 
         @Override
 	public void onOpen(InventoryOpenEvent event) {
-                       //slot
 		addItem(0, new Icon(Material.STONE)));
+		       //slot
 	}
 }
 ```
@@ -41,7 +39,7 @@ public class TestGUI extends GUI {
 Open your GUI to player.
 
 ```java
-new TestGUI(player).open();
+new TestGui(player).open();
 ```
 
 You've completed basic pieces! Visit other wiki pages.
