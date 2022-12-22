@@ -11,6 +11,7 @@ public class Test extends JavaPlugin {
 	@Override
 	public void onEnable() {
 		new InventoryAPI(this).init();
+		ConfigurableGuiCache.resetCaches(); //not obligatory but recommended at configuration reload methods.
 		GuiConfigurationTable.setDefaultConfigurationTable(new GuiConfigurationTable(getConfig()));
 	}
 }
