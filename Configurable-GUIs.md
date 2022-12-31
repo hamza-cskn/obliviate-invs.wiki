@@ -44,7 +44,7 @@ Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
         @Override
 	public void onOpen(InventoryOpenEvent event) {
                 # puts all dysfunctional icons
-		putDysfunctionalIcons(); 
+		putDysfunctionalIcons();
 
                 # puts a functional icon which is named "functional-test-icon"
 		addConfigIcon("functional-test-icon").onClick(e -> {
@@ -84,13 +84,13 @@ example-configurable-gui:
       slot: 4
 ```
 
-
 ### RESULT
 ![image](https://user-images.githubusercontent.com/36128276/179426446-958655aa-264f-4198-a6da-484d83522b72.png)
 
-
-
-
+Also you can get dysfunctional icons using:
+```java
+List<DysfunctionalIcon> = super.getDysfunctionalIcons()```
+`DysfunctionalIcon.class` is very simple fork of `Icon.class`. It does not have extra field or method.
 
 
 ***
@@ -133,7 +133,7 @@ Sometimes developers need to edit itemstacks before they are added to the GUI. F
 
 Example:
 ```java
-addConfigIcon("public", item -> {
+addConfigIcon("any-icon", item -> {
     if (!(item.hasItemMeta() && item.getItemMeta() instanceof SkullMeta meta)) return item;
     meta.setOwningPlayer(Bukkit.getOfflinePlayer(player.getUniqueId()));
     item.setItemMeta(meta);
