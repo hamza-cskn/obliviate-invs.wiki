@@ -89,7 +89,8 @@ example-configurable-gui:
 
 Also you can get dysfunctional icons using:
 ```java
-List<DysfunctionalIcon> = super.getDysfunctionalIcons()```
+List<DysfunctionalIcon> = super.getDysfunctionalIcons()
+```
 `DysfunctionalIcon.class` is very simple fork of `Icon.class`. It does not have extra field or method.
 
 
