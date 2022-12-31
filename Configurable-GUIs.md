@@ -37,7 +37,7 @@ Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
 
 **Functional icons** are executable icons. You must program these icons in-build.
 
-**Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relax about using `getIcon()` or `putIcon()` methods very stylish.
+**Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relax about using `getIcon()` or `addConfigIcon()` methods very stylish.
 
 ### CODE
 ```java
@@ -47,7 +47,7 @@ Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
 		putDysfunctionalIcons(); 
 
                 # puts a functional icon which is named "functional-test-icon"
-		putIcon("functional-test-icon", e -> {
+		addConfigIcon("functional-test-icon").onClick(e -> {
 			player.sendMessage("You clicked");
 		});
 	}
@@ -126,6 +126,22 @@ example-configurable-gui:
 ```
 
 ***
+
+# Manipluating Itemstacks At Intermediate Of Put Process
+
+Sometimes developers need to edit itemstacks before they are added to the GUI. For example you may want to apply skin to player heads.
+
+Example:
+```java
+addConfigIcon("public", item -> {
+    if (!(item.hasItemMeta() && item.getItemMeta() instanceof SkullMeta meta)) return item;
+    meta.setOwningPlayer(Bukkit.getOfflinePlayer(player.getUniqueId()));
+    item.setItemMeta(meta);
+    return item;
+}).onClick(e -> {
+    //handle click event
+});
+```
 
 # Manual Deserializing ItemStacks
 
