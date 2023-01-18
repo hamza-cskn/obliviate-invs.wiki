@@ -39,7 +39,7 @@ Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
 
 **Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relax about using `getIcon()` or `addConfigIcon()` methods very stylish.
 
-### CODE
+### Code
 ```java
         @Override
 	public void onOpen(InventoryOpenEvent event) {
@@ -52,7 +52,7 @@ Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
 		});
 	}
 ```
-### CONFIG
+### Config
 ```YAML
 example-configurable-gui:
   title: 'Custom Title'
@@ -72,7 +72,7 @@ example-configurable-gui:
         #- 'HIDE_ENCHANTS'
         - '*'
 ```
-### MINIMAL CONFIGURATION
+### Minimal Configuration
 You _**must**_ specify sections below to your config file.
 ```YAML
 example-configurable-gui:
@@ -84,7 +84,7 @@ example-configurable-gui:
       slot: 4
 ```
 
-### RESULT
+### Result
 ![image](https://user-images.githubusercontent.com/36128276/179426446-958655aa-264f-4198-a6da-484d83522b72.png)
 
 Also you can get dysfunctional icons using:
@@ -97,7 +97,7 @@ List<DysfunctionalIcon> = super.getDysfunctionalIcons()
 ## What Are GUI Configuration Tables
 GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
 
-#### DEFAULT
+#### Default
 ```yaml
 example-configurable-gui:
   title: 'Custom Title'
@@ -113,7 +113,7 @@ new GuiConfigurationTable(myMenuConfig).setMaterialSectionName("type");
 ```
 Changes the 'material' section name to 'type' for GUIs in myMenuConfig.
 
-#### AFTER THE CODE ABOVE
+#### After the code above
 ```yaml
 example-configurable-gui:
   title: 'Custom Title'
@@ -170,7 +170,7 @@ example-root-section:
 ItemStackSerializer.serializeItemStack(item, section);
 ```
 
-#### AFTER THE CODE ABOVE
+#### After the code above
 ```yaml
 example-root-section:
   item:
@@ -196,5 +196,5 @@ item2:
         PROTECTION_PROJECTILE: 4
 ```
 - **item1** is a simple diamond chestplate. It doesn't have any metadata.
-- **item2** is an enchanted book. Enchantment books has custom nbts for storing enchantments. So, serializer called Bukkit's serializer.
+- **item2** is an enchanted book. Enchantment books has custom NBTs for storing enchantments. So, serializer called Bukkit's serializer.
 
