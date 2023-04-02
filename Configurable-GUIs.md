@@ -200,20 +200,17 @@ item2:
 
 # Gui Configuration Sections
 
-### title
+## title
 Defines title text of the Gui.
 
 `title: 'Select a game to play'`
 
-### row
+## row
 Defines row amount of the Gui.
 
 `row: 5`
 
-## icons
-Defines all icons of the Gui.
-
-### slot
+## slot
 Defines slot of the icon. If the icon is a dysfunctional icon, you can specify multiple slot.
 
 `slot: 5`
@@ -222,15 +219,15 @@ Dysfunctional Icon only:
 `slot: 1,3,5`
 `slot: 1-5` (represents 1,2,3,4,5)
 
-### material
+## material
 Defines type of the icon
 example: `material: STONE`
 
-### display-name
+## display-name
 Defines name of the icon.
 example: `display-name: 'Gem'`
 
-### lore
+## lore
 Defines description of the icon.
 example: 
 ```yaml
@@ -239,12 +236,12 @@ lore:
   - 'line 2'
 ```
 
-### amount
+## amount
 Defines amount of the icon.
 
 `amount: 5`
 
-### enchantments
+## enchantments
 Defines enchantments of the icon. (supports enchanted books)
 ```yaml
 enchantments:
@@ -252,22 +249,22 @@ enchantments:
   - 'UNBREAKING:5'
 ```
 
-### custom-model-data
+## custom-model-data
 Defines custom model data of the icon. (only supports 1.14+ servers)
 
 `custom-model-data: 500`
 
-### durability
+## durability
 defines durability/damage of the icon.
 
 `durability: 30`
 
-### unbreakable
+## unbreakable
 Defines the icon is unbreakable or not. (only supports 1.11+ servers)
 
 `unbreakable: true`
 
-### item-flags
+## item-flags
 Defines item flags of the icon. You can hide additional informations from the item. '*' wildcard is allowed.
 
 ```yaml
@@ -280,7 +277,7 @@ item-flags:
   - 'HIDE_ENCHANTS'
 ```
 
-### glow
+## glow
 Defines the icon should glow or not. If the icon is enchanted glow section does not matter. This section simply adds an enchantment and hides using item flags.
 
 `glow: true`
