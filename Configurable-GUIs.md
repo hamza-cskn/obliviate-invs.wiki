@@ -94,7 +94,7 @@ List<DysfunctionalIcon> = super.getDysfunctionalIcons()
 
 ***
 
-## What Are GUI Configuration Tables
+# What Are GUI Configuration Tables
 GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
 
 #### Default
@@ -144,7 +144,7 @@ addConfigIcon("any-icon", item -> {
 
 # Manual Deserializing ItemStacks
 
-Sometimes you may need deserialize itemstacks manually. obliviate-invs uses `mc.obliviate.inventory.configurable.util.ItemStackSerializer.class` to deserializing. 
+Sometimes you may need deserialize itemstacks manually. obliviate-invs uses `mc.obliviate.inventory.configurable.util.ItemStackSerializer.class` to deserialize. 
 
 ## Deserializing YAML Configuration To Item
 ```java
@@ -198,3 +198,89 @@ item2:
 - **item1** is a simple diamond chestplate. It doesn't have any metadata.
 - **item2** is an enchanted book. Enchantment books has custom NBTs for storing enchantments. So, serializer called Bukkit's serializer.
 
+# Gui Configuration Sections
+
+### title
+Defines title text of the Gui.
+
+`title: 'Select a game to play'`
+
+### row
+Defines row amount of the Gui.
+
+`row: 5`
+
+## icons
+Defines all icons of the Gui.
+
+### slot
+Defines slot of the icon. If the icon is a dysfunctional icon, you can specify multiple slot.
+
+`slot: 5`
+
+Dysfunctional Icon only:
+`slot: 1,3,5`
+`slot: 1-5` (represents 1,2,3,4,5)
+
+### material
+Defines type of the icon
+example: `material: STONE`
+
+### display-name
+Defines name of the icon.
+example: `display-name: 'Gem'`
+
+### lore
+Defines description of the icon.
+example: 
+```yaml
+lore:
+  - 'line 1'
+  - 'line 2'
+```
+
+### amount
+Defines amount of the icon.
+
+`amount: 5`
+
+### enchantments
+Defines enchantments of the icon. (supports enchanted books)
+```yaml
+enchantments:
+  - 'PROTECTION:2'
+  - 'UNBREAKING:5'
+```
+
+### custom-model-data
+Defines custom model data of the icon. (only supports 1.14+ servers)
+
+`custom-model-data: 500`
+
+### durability
+defines durability/damage of the icon.
+
+`durability: 30`
+
+### unbreakable
+Defines the icon is unbreakable or not. (only supports 1.11+ servers)
+
+`unbreakable: true`
+
+### item-flags
+Defines item flags of the icon. You can hide additional informations from the item. '*' wildcard is allowed.
+
+```yaml
+item-flags:
+  - '*'
+```
+
+```yaml
+item-flags:
+  - 'HIDE_ENCHANTS'
+```
+
+### glow
+Defines the icon should glow or not. If the icon is enchanted glow section does not matter. This section simply adds an enchantment and hides using item flags.
+
+`glow: true`
