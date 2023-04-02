@@ -100,7 +100,7 @@ public class TestGUI extends GUI {
 
 		AdvancedSlot advancedSlot1 = addAdvancedIcon(14, new Icon(Material.BARRIER));
 
-		advancedSlot1.onPreClick((e, item) -> {
+		advancedSlot1.onPrePutClick((e, item) -> {
 			if (!item.getType().equals(Material.LAPIS_LAZULI)) {
 				player.sendMessage("You cannot put items here except lapis lazuli.");
 				return true;
