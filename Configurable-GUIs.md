@@ -97,6 +97,11 @@ List<DysfunctionalIcon> = super.getDysfunctionalIcons()
 # What Are GUI Configuration Tables
 GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
 
+Defining custom config file to your gui example:
+```java
+new MyConfigurableGui(new GuiConfigurationTable(getConfig())).open(player);
+```
+
 #### Default
 ```yaml
 example-configurable-gui:
