@@ -99,7 +99,7 @@ GUI Configuration Tables defines your gui config and their section names. For ex
 
 #### Defining custom config file to your gui example
 ```java
-new MyConfigurableGui(new GuiConfigurationTable(getConfig())).open(player);
+new MyConfigurableGui(player, "gui-id", new GuiConfigurationTable(getConfig())).open();
 ```
 
 #### Default
