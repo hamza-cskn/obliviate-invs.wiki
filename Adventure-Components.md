@@ -1,6 +1,6 @@
 # Adventure Components
 
-The obliviate-invs library supports components since version 4.1.12. However, it is not designed for components directly. To utilize components, you should use a proxy class. The class you need to use is called ComponentIcon, which can be found in the [Core module](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/ComponentIcon.java).
+The obliviate-invs library supports components since version 4.1.12. However, it is not designed for components directly. To utilize components, you should use a proxy class. The class you need to use is called [ComponentIcon](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/ComponentIcon.java), which can be found in the core module.
 
 ## Converting Icon to ComponentIcon
 To convert an icon into a component icon, you can use the static method provided by ComponentIcon:
