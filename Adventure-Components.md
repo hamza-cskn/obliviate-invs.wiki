@@ -1,18 +1,22 @@
 # Adventure Components
-obliviate-invs supports components since 4.1.12. So it is not designed for components. So you should use a proxy class to use them. The class is [ComponentIcon](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/ComponentIcon.java). It is comes from Core module.
+
+The obliviate-invs library supports components since version 4.1.12. However, it is not designed for components directly. To utilize components, you should use a proxy class. The class you need to use is called ComponentIcon, which can be found in the [Core module](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/ComponentIcon.java).
 
 ## Converting Icon to ComponentIcon
-ComponentIcon has a static method to convert icon into component icon:
-`ComponentIcon.fromIcon(new Icon(Material.STONE))`
-However, Icon class have a easy-to-use method to do it.
-`ComponentIcon compIcon = new Icon(Material.STONE).toComp()`
+To convert an icon into a component icon, you can use the static method provided by ComponentIcon:
+ComponentIcon.fromIcon(new Icon(Material.STONE))
+
+Alternatively, the Icon class also has a convenient method for this conversion:
+ComponentIcon compIcon = new Icon(Material.STONE).toComp()
 
 ## Converting ComponentIcon to Icon
-If you know proxy-pattern, you know that each ComponentIcon actually contains an Icon object inside. So, you can easily access it using:
-`compIcon.toIcon()`
+If you are familiar with the proxy pattern, you know that each ComponentIcon actually contains an Icon object internally. Therefore, you can easily access it using the following method:
+compIcon.toIcon()
 
 ## Difference between Icon & ComponentIcon
-ComponentIcon and Icon has completely same methods such as `setAmount`,`setDurability`,`hideFlags`, etc.
+Both ComponentIcon and Icon have the same set of methods, such as setAmount, setDurability, hideFlags, etc.
 
-ComponentIcon does not have a setLore,appendLore,insertLore,setName methods **that need a string parameter**. ComponentIcon only uses components.
-Icon does not have a setLore,appendLore,insertLore,setName methods **that need a component parameter**. Icon only uses strings.
+However, there are some differences in the available methods for setting lore, appending lore, inserting lore, and setting the name:
+
+- ComponentIcon does not have methods like setLore, appendLore, insertLore, or setName that require a string parameter. Instead, ComponentIcon exclusively uses components.
+- On the other hand, Icon does not have methods like setLore, appendLore, insertLore, or setName that require a component parameter. It only uses strings.
