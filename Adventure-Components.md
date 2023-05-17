@@ -4,13 +4,16 @@ The obliviate-invs library supports components since version 4.1.12. However, it
 
 ## Converting Icon to ComponentIcon
 To convert an icon into a component icon, you can use the static method provided by ComponentIcon:
+
 `ComponentIcon.fromIcon(new Icon(Material.STONE))`
 
 Alternatively, the Icon class also has an easy-to-use method for this conversion:
+
 `ComponentIcon compIcon = new Icon(Material.STONE).toComp()`
 
 ## Converting ComponentIcon to Icon
 If you are familiar with the proxy pattern, you know that each ComponentIcon actually contains an Icon object internally. Therefore, you can easily access it using the following method:
+
 `compIcon.toIcon()`
 
 ## Difference between Icon & ComponentIcon
