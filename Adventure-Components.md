@@ -4,6 +4,7 @@ The obliviate-invs library supports components since version 4.1.12. However, it
 
 ## Summary
 To use components: `new Icon(Material.STONE).toComp().setName(Component.text("name"))`
+
 To use strings: `new Icon(Material.STONE).setName("name")`
 
 ## Converting Icon to ComponentIcon
