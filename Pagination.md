@@ -55,7 +55,6 @@ this.pagination.getItems();
 * Page navigators.
 * Custom gui titles.
 * Formatted lores and display names.
-* 
 
 ```java
 package mc.obliviate.supershops.gui;
