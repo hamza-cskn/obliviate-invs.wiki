@@ -9,7 +9,7 @@ Listen icon and uncancel event.
 
 ```java
 new Icon().onClick(e -> {
-    e.setCancelled(true);
+    e.setCancelled(false);
 })
 ```
 
