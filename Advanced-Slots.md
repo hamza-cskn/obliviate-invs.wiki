@@ -45,11 +45,11 @@ public class TestGui extends Gui {
 		});
 
                 advancedSlot.onPut((event, item) -> {
-                        player.sendMessage("You putted " item.getAmount() + " of "+ item.getType())
+                        player.sendMessage("You putted " + item.getAmount() + " of "+ item.getType())
 		});
 
                 advancedSlot.onPickup((event, item) -> {
-                        player.sendMessage("You took " item.getAmount() + " of "+ item.getType())
+                        player.sendMessage("You took " + item.getAmount() + " of "+ item.getType())
 		});
 ```
 `event` and `item` parameters are non-null.
