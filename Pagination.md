@@ -97,7 +97,7 @@ public class CategoryGUI extends Gui {
 		calculateAndUpdatePagination();
 		if (paginationManager.getCurrentPage() != 0) {
 			addItem(0, new Icon(XMaterial.ARROW.parseItem()).setName("§aPrevious").onClick(e -> {
-				paginationManager.goNextPage();
+				paginationManager.goPreviousPage();
 				calculateAndUpdatePagination();
 			}));
 		}
