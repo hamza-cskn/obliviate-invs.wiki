@@ -92,7 +92,7 @@ public class TestGUI extends GUI {
 
 		AdvancedSlot advancedSlot2 = addAdvancedIcon(12, new Icon(Material.BARRIER));
 
-		advancedSlot2.onPut(e -> {
+		advancedSlot2.onPut((e, item) -> {
 			enchantItem();
 		});
 
@@ -106,7 +106,7 @@ public class TestGUI extends GUI {
 				return true;
 			}
 			return false;
-		}).onPut(e -> {
+		}).onPut((e, item) -> {
 			enchantItem();
 		});
 
