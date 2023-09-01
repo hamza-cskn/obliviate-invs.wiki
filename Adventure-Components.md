@@ -28,3 +28,12 @@ However, there are some differences in the available methods for setting lore, a
 
 - ComponentIcon does not have methods like setLore, appendLore, insertLore, or setName that require a string parameter. Instead, ComponentIcon exclusively uses components.
 - On the other hand, Icon does not have methods like setLore, appendLore, insertLore, or setName that require a component parameter. It only uses strings.
+
+## Passing __real__ component to Gui title
+ObliviateInvs allows you to modify created Bukkit inventory object. Just override [`createInventory()`](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/Gui.java#L427-L453) method.
+```java
+@Override
+protected Inventory createInventory(InventoryHolder owner, int size, String title) {
+	return Bukkit.createInventory(null, size, YOUR_COMPONENT);
+}
+```
