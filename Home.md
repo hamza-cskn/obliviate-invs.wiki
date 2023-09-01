@@ -2,6 +2,39 @@ Welcome to the ObliviateInvs wiki!
 
 # Beggining to using ObliviateInvs
 
+### Step 0
+<details>
+  <summary>Are you beginner in Java?</summary>
+
+If you're new in Java, research what are [buildtool](https://en.wikipedia.org/wiki/Build_automation) softwares. We're mostly use [Maven](https://maven.apache.org) or [Gradle](https://gradle.org) to manage our libraries. These informations should be enough to research. After learned them, use appropriate code below.
+</details>
+
+#### Maven
+```xml
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+
+<dependency>
+    <groupId>com.github.hamza-cskn.obliviate-invs</groupId>
+    <artifactId>core</artifactId>
+    <version>{INSERT_VERSION_HERE}</version>
+</dependency>
+```
+
+#### Gradle
+```gradle
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    implementation 'com.github.hamza-cskn.obliviate-invs:core:{INSERT_VERSION_HERE}'
+    //implementation 'com.github.hamza-cskn.obliviate-invs:configurablegui:{INSERT_VERSION_HERE}'
+}
+```
+
 ### Step 1
 Initalize the inventory API.
 
