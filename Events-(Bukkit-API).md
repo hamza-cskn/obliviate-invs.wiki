@@ -32,4 +32,4 @@ ObliviateInvs also triggers [Bukkit Events](https://bukkit.fandom.com/wiki/Event
 **Trigger:** When an inventory is opened and overridden by another inventory, the event will be triggered for the old one.
 **Cancellable:** False
 
-Overrided inventories does not triggers inventory close event in old versions. This bug creates issues in some mechanisms. The obliviate-invs automatically fixes that bug. In modern versions, the natural inventory close event works properly.
+Overrided inventories does not triggers inventory close event in old versions. This bug creates issues in some mechanisms (scheduler problems). The obliviate-invs automatically fixes that bug. In modern versions, the natural inventory close event works properly.
