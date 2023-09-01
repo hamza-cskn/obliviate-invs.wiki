@@ -1,7 +1,9 @@
 ObliviateInvs also triggers [Bukkit Events](https://bukkit.fandom.com/wiki/Event_API_Reference). Here is why you may want to use these events:
 * To handle all guis.
 * To make your codes independent.
-* To use events that has maximum priority. (Mostly, cancellable)
+* To use events that has maximum priority.
+* To cancel some uncancellable operations.
+
 
 ## List of events
 
