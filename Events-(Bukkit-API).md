@@ -33,3 +33,11 @@ ObliviateInvs also triggers [Bukkit Events](https://bukkit.fandom.com/wiki/Event
 **Cancellable:** False
 
 Overrided inventories does not triggers inventory close event in old versions. This bug creates issues in some mechanisms (scheduler problems). The obliviate-invs automatically fixes that bug. In modern versions, the natural inventory close event works properly.
+
+## Usage
+```java
+@EventHandler
+public void onClick(final GuiPreClickEvent event) {
+    event.setCancelled(false); // before deploy that code to your plugin, ensure you hate your life.
+}
+```
