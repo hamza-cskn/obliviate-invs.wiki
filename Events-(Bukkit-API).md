@@ -17,15 +17,19 @@ ObliviateInvs also triggers [Bukkit Events](https://bukkit.fandom.com/wiki/Event
 
 **Cancellable:** True
 
-### [GuiPreCloseEvent](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/event/GuiPreCloseEvent.java)
-**Trigger:** When any gui closed.
-
-**Cancellable:** False
-
 ### [GuiPreOpenEvent](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/event/GuiPreOpenEvent.java)
 **Trigger:** When any gui opened.
 
 **Cancellable:** True
 
+### [GuiPreCloseEvent](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/event/GuiPreCloseEvent.java)
+**Trigger:** When any gui closed.
+
+**Cancellable:** False
+
 ### [FakeInventoryCloseEvent](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/event/customclosevent/FakeInventoryCloseEvent.java)
 
+**Trigger:** When an inventory is opened and overridden by another inventory, the event will be triggered for the old one.
+**Cancellable:** False
+
+Overrided inventories does not triggers inventory close event in old versions. This bug creates issues in some mechanisms. The obliviate-invs automatically fixes that bug. In modern versions, the natural inventory close event works properly.
