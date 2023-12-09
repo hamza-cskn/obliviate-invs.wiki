@@ -82,7 +82,7 @@ public class SelectServerGUI extends Gui {
 	@Override
 	public boolean onClick(InventoryClickEvent event) {
                 super.onClick(event);
-		player.sendMessage("You clicked on this gui!");
+		player.sendMessage("You clicked to the gui!");
 		return true; //returns should event be cancelled
 	}
 
