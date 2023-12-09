@@ -19,7 +19,7 @@ If you're new in Java, research what are [buildtool](https://en.wikipedia.org/wi
 <dependency>
     <groupId>com.github.hamza-cskn.obliviate-invs</groupId>
     <artifactId>core</artifactId>
-    <version>{INSERT_VERSION_HERE}</version>
+    <version>INSERT_VERSION_HERE</version>
 </dependency>
 ```
 
@@ -30,8 +30,8 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.hamza-cskn.obliviate-invs:core:{INSERT_VERSION_HERE}'
-    //implementation 'com.github.hamza-cskn.obliviate-invs:configurablegui:{INSERT_VERSION_HERE}'
+    implementation 'com.github.hamza-cskn.obliviate-invs:core:INSERT_VERSION_HERE'
+    //implementation 'com.github.hamza-cskn.obliviate-invs:configurablegui:INSERT_VERSION_HERE'
 }
 ```
 
