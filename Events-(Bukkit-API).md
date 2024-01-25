@@ -1,19 +1,19 @@
 ObliviateInvs also triggers [Bukkit Events](https://bukkit.fandom.com/wiki/Event_API_Reference). Here is why you may want to use these events:
-* To handle all guis.
+* To handle all GUIs.
 * To make your codes independent.
-* To use events that has maximum priority.
-* To cancel some uncancellable operations.
+* To use events that have maximum priority.
+* To cancel some normally uncancellable operations.
 
 
 ## List of events
 
 ### [GuiPreClickEvent](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/event/GuiPreClickEvent.java)
-**Trigger:** When any player clicked to any slot of any gui.
+**Trigger:** When any player clicks on any slot of any GUI.
 
 **Cancellable:** True
 
 ### [GuiPreDragEvent](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/event/GuiPreDragEvent.java)
-**Trigger:** When any player dragged any item at any slot of any gui.
+**Trigger:** When any player drags any item at any slot of any GUI.
 
 **Cancellable:** True
 
@@ -23,7 +23,7 @@ ObliviateInvs also triggers [Bukkit Events](https://bukkit.fandom.com/wiki/Event
 **Cancellable:** True
 
 ### [GuiPreCloseEvent](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/event/GuiPreCloseEvent.java)
-**Trigger:** When any gui closed.
+**Trigger:** When any GUI is closed.
 
 **Cancellable:** False
 
@@ -33,12 +33,12 @@ ObliviateInvs also triggers [Bukkit Events](https://bukkit.fandom.com/wiki/Event
 
 **Cancellable:** False
 
-Overrided inventories does not triggers inventory close event in old versions. This bug creates issues in some mechanisms (scheduler problems). The obliviate-invs automatically fixes that bug. In modern versions, the natural inventory close event works properly.
+Overrided inventories do not trigger inventory close events in old versions. This bug creates issues in some mechanisms (scheduler problems). The obliviate-invs automatically fixes that bug. In modern versions, the natural inventory close event works properly.
 
 ## Usage
 ```java
 @EventHandler
 public void onClick(final GuiPreClickEvent event) {
-    event.setCancelled(false); // before deploy that code to your plugin, ensure you hate your life.
+    event.setCancelled(false); // before deploying that code to your plugin, ensure you hate your life.
 }
 ```
