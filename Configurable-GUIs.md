@@ -1,9 +1,12 @@
 # Beggining to use configurable GUIs
+ObliviateInvs can manage your YAML configuration files to load GUIs. It is super useful for creating user-friendly plugins. Keep in your mind, that carrying GUI codes to configuration files comes with some issues and restrictions. Because you have to support complex items like fireworks, books, etc. Also, your icons may need complex behavior and graphics.
+
+ObliviateInvs solves these issues and breaks these restrictions. Also, we provided rich configuration stuff that came to our mind.
 
 ## Step 1
 Specify your menu configuration section/file to the API.
 
-Its called with 'default table' because you can specify different configuration files for each gui.
+It's called with 'default table' because you can specify different configuration files for each GUI.
 
 ```java
 public class Test extends JavaPlugin {
@@ -18,9 +21,9 @@ public class Test extends JavaPlugin {
 ```
 
 ## Step 2
-Extend ConfigurableGui class. This class extends the Gui class. You cannot set title and size of configurable guis in constructor. These attributes automatically sets on init. If you want override them, you can use setTitle, setSize methods after super() call.
+Extend ConfigurableGui class. This class extends the Gui class. You cannot set the title and size of configurable GUIs in the constructor. These attributes are automatically set on init. If you want to override them, you can use setTitle, setSize methods after super() call.
 
-Second parameter is id of the GUI. This id will be used on configuration sections. If you want to change section name but you don't want to change id of GUI, then override getSectionPath() method.
+The second parameter is the id of the GUI. This id will be used in configuration sections. If you want to change the section name but you don't want to change id of the GUI, then override getSectionPath() method.
 ```java
 public class ConfigurableTestGUI extends ConfigurableGui {
 
@@ -31,22 +34,22 @@ public class ConfigurableTestGUI extends ConfigurableGui {
 ```
 
 ## Step 3
-Put icons to your gui. Icons are split into two. Functional and Dysfunctional.
+Put icons on your GUI. Icons are split into two. Functional and Dysfunctional.
 
-**Dysfunctional icons** are completely configuration file based and independent any extra in-build code. You can add custom dysfunctional icons only using the config. For example, filler items.
+**Dysfunctional icons** are completely configuration file based and independent of any extra in-build code. You can add custom dysfunctional icons only using the config. For example, filler items.
 
 **Functional icons** are executable icons. You must program these icons in-build.
 
-**Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relax about using `getIcon()` or `addConfigIcon()` methods very stylish.
+**Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relaxed about using `getIcon()` or `addConfigIcon()` methods very stylishly.
 
 ### Code
 ```java
         @Override
 	public void onOpen(InventoryOpenEvent event) {
-                # puts all dysfunctional icons
+                // puts all dysfunctional icons
 		putDysfunctionalIcons();
 
-                # puts a functional icon which is named "functional-test-icon"
+                // puts a functional icon which is named "functional-test-icon"
 		addConfigIcon("functional-test-icon").onClick(e -> {
 			player.sendMessage("You clicked");
 		});
@@ -73,7 +76,7 @@ example-configurable-gui:
         - '*'
 ```
 ### Minimal Configuration
-You _**must**_ specify sections below to your config file.
+You _**must**_ specify the sections below in your config file.
 ```YAML
 example-configurable-gui:
   title: 'Custom Title'
@@ -87,7 +90,7 @@ example-configurable-gui:
 ### Result
 ![image](https://user-images.githubusercontent.com/36128276/179426446-958655aa-264f-4198-a6da-484d83522b72.png)
 
-Also you can get dysfunctional icons using:
+Also, you can get dysfunctional icons using:
 ```java
 List<DysfunctionalIcon> = super.getDysfunctionalIcons()
 ```
@@ -95,9 +98,9 @@ List<DysfunctionalIcon> = super.getDysfunctionalIcons()
 ***
 
 # What Are GUI Configuration Tables
-GUI Configuration Tables defines your gui config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also gui configuration files defines section names too.
+GUI Configuration Tables define your GUI config and their section names. For example, imagine that you want to make different configuration files for each gui thennnn you have to make different gui configuration tables for each gui. Also, GUI configuration files define section names too.
 
-#### Defining custom config file to your gui example
+#### Defining custom config file to your GUI example
 ```java
 new MyConfigurableGui(player, "gui-id", new GuiConfigurationTable(getConfig())).open();
 ```
@@ -131,9 +134,9 @@ example-configurable-gui:
 
 ***
 
-# Manipluating Itemstacks At Intermediate Of Put Process
+# Manipluating Itemstacks At the Intermediate Of Put Process
 
-Sometimes developers need to edit itemstacks before they are added to the GUI. For example you may want to apply skin to player heads.
+Sometimes developers need to edit itemstacks before they are added to the GUI. For example, you may want to apply skin to player heads.
 
 Example:
 ```java
@@ -149,13 +152,13 @@ addConfigIcon("any-icon", item -> {
 
 # Manual Deserializing ItemStacks
 
-Sometimes you may need deserialize itemstacks manually. obliviate-invs uses `mc.obliviate.inventory.configurable.util.ItemStackSerializer.class` to deserialize. 
+Sometimes you may need to deserialize itemstacks manually. obliviate-invs uses `mc.obliviate.inventory.configurable.util.ItemStackSerializer.class` to deserialize. 
 
 ## Deserializing YAML Configuration To Item
 ```java
 ItemStack item = ItemStackSerializer.deserializeItemStack(section, guiConfigurationTable);
 ```
-This method deserialize a configuration as an itemstack. This method parses item type, name, lore, amount, durability, enchantment, item flags, custom model data and unbreakability. However, this method does not parse placeholders because this type of itemstack must be raw to caching itemstacks and applying placeholders at runtime.
+This method deserializes a configuration as an itemstack. This method parses item type, name, lore, amount, durability, enchantment, item flags, custom model data and unbreakability. However, this method does not parse placeholders because this type of itemstack must be raw to caching itemstacks and applying placeholders at runtime.
 
 ## Placeholder Appling
 ```java
@@ -184,7 +187,7 @@ example-root-section:
 ```
 
 ### Serializing Complex Item Datas
-Some item stacks has complex metadatas. For example; potions, banners, fireworks, enchanted books, written books and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it do a favor for developers. The serializer calls Bukkit's own serializer methods.
+Some item stacks have complex metadata. For example; potions, banners, fireworks, enchanted books, written books, and skulls. ItemStack Serializer of obliviate-invs is not designed for these metadatas but it does a favor for developers. The serializer is called Bukkit's own serializer methods.
 
 ```yaml
 item1:
@@ -201,7 +204,7 @@ item2:
         PROTECTION_PROJECTILE: 4
 ```
 - **item1** is a simple diamond chestplate. It doesn't have any metadata.
-- **item2** is an enchanted book. Enchantment books has custom NBTs for storing enchantments. So, serializer called Bukkit's serializer.
+- **item2** is an enchanted book. Enchantment books have custom NBTs for storing enchantments. So, the serializer is called Bukkit's serializer.
 
 # Gui Configuration Sections
 
@@ -211,7 +214,7 @@ Defines title text of the Gui.
 `title: 'Select a game to play'`
 
 ## row
-Defines row amount of the Gui.
+Defines row amount of the GUI.
 
 `row: 5`
 
@@ -235,7 +238,7 @@ Defines type of the icon
 `material: STONE`
 
 ## display-name
-Defines name of the icon.
+Defines the name of the icon.
 
 **Examples:**
 
@@ -304,7 +307,7 @@ item-flags:
 ```
 
 ## glow
-Defines the icon should glow or not. If the icon is enchanted glow section does not matter. This section simply adds an enchantment and hides using item flags.
+Defines the icon should glow or not. If the icon is enchanted glow section does not matter. This section adds an enchantment and hides using item flags.
 
 **Examples:**
 
