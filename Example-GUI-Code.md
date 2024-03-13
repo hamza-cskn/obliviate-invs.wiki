@@ -11,10 +11,10 @@ public class SelectServerGUI extends Gui {
 	@Override
 	public void onOpen(InventoryOpenEvent event) {
 
-		//add stone to first available slot of gui
+		//add stone to the first available slot of gui
 		addItem(Material.STONE); 
 
-		//add stone to first available slot of gui
+		//add stone to the first available slot of gui
 		addItem(new ItemStack(Material.STONE));
 
 		//add emerald to 13. slot of gui
@@ -51,7 +51,7 @@ public class SelectServerGUI extends Gui {
 		});
 
 		anIcon.onDrag(e -> { //define drag event as variable named 'e'
-			player.sendMessage("You draged the icon!"); //send message when player draged
+			player.sendMessage("You dragged the icon!"); //send message when player dragged
 			e.getCursor(); //you can use drag action as 'e' variable
 		});
 
@@ -83,7 +83,7 @@ public class SelectServerGUI extends Gui {
 	public boolean onClick(InventoryClickEvent event) {
                 super.onClick(event);
 		player.sendMessage("You clicked to the gui!");
-		return true; //returns should event be cancelled
+		return false; // false -> cancel the event, true -> do not cancel the event.
 	}
 
 	@Override
