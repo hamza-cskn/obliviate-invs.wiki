@@ -1,6 +1,9 @@
 # Pagination
 
-All GUI objects should have special pagination manager.
+All GUI objects should have a special pagination manager.
+
+## TL;DR
+Allows you to show tons of items part by part. Just copy the code blocks.
 
 ## How to use
 
