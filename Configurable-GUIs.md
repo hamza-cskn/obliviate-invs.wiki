@@ -40,7 +40,7 @@ Put icons on your GUI. Icons are split into two. Functional and Dysfunctional.
 
 **Functional icons** are executable icons. You must program these icons in-build.
 
-**Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relaxed about using `getIcon()` or `addConfigIcon()` methods very stylishly.
+**Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relaxed about using `getIcon()` or `addConfigIcon()` methods very often.
 
 ### Code
 ```java
