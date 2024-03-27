@@ -2,7 +2,7 @@
 
 The obliviate-invs library supports components since version 4.1.12. However, it is not designed for components directly. To utilize components, you should use a proxy class. The class you need to use is called [ComponentIcon](https://github.com/hamza-cskn/obliviate-invs/blob/master/core/src/main/java/mc/obliviate/inventory/ComponentIcon.java), which can be found in the core module.
 
-## Summary
+## TL;DR
 To use components: `new Icon(Material.STONE).toComp().setName(Component.text("name"))`
 
 To use strings: `new Icon(Material.STONE).setName("name")`
