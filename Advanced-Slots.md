@@ -12,6 +12,16 @@ I called these slots 'Advanced Slots'. ObliviateInvs introduces this feature on 
 
 You can make Hypixel Skyblock's gui system.
 
+## TL;DR
+These are icons that act like a slot.
+```java
+AdvancedSlot advancedSlot = advancedSlotManager.addAdvancedIcon(1, new Icon(Material.BARRIER));
+advancedSlot
+	.onPut((event, item) -> /* void func */)
+	.onPickup((event, item) -> /* void func */);
+```
+
+
 # Gifs
 ![advslots1](https://user-images.githubusercontent.com/36128276/162962990-fd926a92-b410-4986-a8b4-76f300ed47b6.gif)
 ![advslots2](https://user-images.githubusercontent.com/36128276/151204354-dc9f279a-dc6c-48bb-b41d-5dac4479afdd.gif)
