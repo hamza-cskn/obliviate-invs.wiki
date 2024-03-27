@@ -42,14 +42,14 @@ Put icons on your GUI. Icons are split into two. Functional and Dysfunctional.
 
 **Note:** ObliviateInvs caches serialized itemstacks as itemstack (not as configuration section). Feel relaxed about using `getIcon()` or `addConfigIcon()` methods very often.
 
+Passing names of functional icons is not required but if you don't, obliviate-invs will put these icons as dysfunctional until your addConfigIcon method overrides them. If you do not put the functional icons in some cases, this behavior may cause some misunderstanding for users.
+
 ### Code
 ```java
         @Override
 	public void onOpen(InventoryOpenEvent event) {
-                // puts all dysfunctional icons
-		putDysfunctionalIcons();
+		putDysfunctionalIcons("functional-test-icon"); // passing functional icons' names are recommended
 
-                // puts a functional icon which is named "functional-test-icon"
 		addConfigIcon("functional-test-icon").onClick(e -> {
 			player.sendMessage("You clicked");
 		});
