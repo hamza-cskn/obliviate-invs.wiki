@@ -4,7 +4,7 @@ ObliviateInvs can manage your YAML configuration files to load GUIs. It is super
 ObliviateInvs solves these issues and breaks these restrictions. Also, we provided rich configuration stuff that came to our mind.
 
 ## TL;DR
-Read the code blocks.
+Copy the code blocks.
 
 ## Step 1
 Specify your menu configuration section/file to the API.
