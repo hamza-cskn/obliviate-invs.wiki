@@ -1,12 +1,15 @@
 # Beggining to use configurable GUIs
-ObliviateInvs can manage your YAML configuration files to load GUIs. It is super useful for creating user-friendly plugins. Keep in your mind, that carrying GUI codes to configuration files comes with some issues and restrictions. Because you have to support complex items like fireworks, books, etc. Also, your icons may need complex behavior and graphics.
+ObliviateInvs can manage your YAML configuration files to load GUIs. It is super useful for creating user-friendly plugins. Just to let you know, that carrying GUI codes to configuration files comes with some issues and restrictions. Because you have to support complex items like fireworks, books, etc. Also, your icons may need complex behavior and graphics.
 
 ObliviateInvs solves these issues and breaks these restrictions. Also, we provided rich configuration stuff that came to our mind.
+
+## TL;DR
+Read the code blocks.
 
 ## Step 1
 Specify your menu configuration section/file to the API.
 
-It's called with 'default table' because you can specify different configuration files for each GUI.
+It's called a 'default table' because you can specify different configuration files for each GUI.
 
 ```java
 public class Test extends JavaPlugin {
