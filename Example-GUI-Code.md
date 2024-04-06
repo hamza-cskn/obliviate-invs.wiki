@@ -89,12 +89,12 @@ public class SelectServerGUI extends Gui {
 	@Override
 	public void onClose(InventoryCloseEvent event) {
                 super.onClose(event);
-		open(); //update menu
+		Bukkit.getScheduler().runTask(plugin, this::open); //see 1.
 		player.sendMessage("You can not close this menu!");
 	}
 
 
 }
-
-
 ```
+
+[1.](https://github.com/hamza-cskn/obliviate-invs/issues/57) <- Explained why we don't use just `open()` at close.
